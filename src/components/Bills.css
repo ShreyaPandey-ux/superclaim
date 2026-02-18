@@ -1,0 +1,63 @@
+.bill-container {
+    padding: 30px;
+    min-height: 100vh;
+    background-color: #f3f4f6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.title {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #1f2937;
+}
+
+.claim-bills-card {
+    margin-bottom: 40px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.bill-card {
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.invoice-table,
+.items-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 10px;
+}
+
+.invoice-table th,
+.invoice-table td,
+.items-table th,
+.items-table td {
+    border: 1px solid #d1d5db;
+    padding: 10px;
+    text-align: left;
+}
+
+.invoice-table th,
+.items-table th {
+    background-color: #2563eb;
+    color: white;
+}
+
+.items-table tbody tr.nme-item {
+    background-color: #fee2e2;
+    /* light red for NME items */
+    font-weight: 600;
+}
+
+.items-table tbody tr:hover {
+    background-color: #f3f4f6;
+}
+
+.no-data {
+    text-align: center;
+    color: #6b7280;
+    font-size: 16px;
+}

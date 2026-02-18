@@ -1,0 +1,86 @@
+/* Home.css */
+
+/* Page container with gradient background */
+.home-container {
+    min-height: 100vh;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #e0f7fa, #d1c4e9);
+    /* light blue to soft purple */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main heading */
+.home-container h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1f2937;
+    /* dark gray */
+    margin-bottom: 10px;
+}
+
+/* Subtext */
+.home-container p {
+    font-size: 18px;
+    color: #4b5563;
+    /* medium gray */
+    margin-bottom: 40px;
+    max-width: 700px;
+}
+
+/* Cards container */
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Individual card */
+.card {
+    background: #ffffff;
+    padding: 25px 20px;
+    border-radius: 15px;
+    width: 260px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Card hover effect */
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Card heading */
+.card h2 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 10px;
+}
+
+/* Card description */
+.card p {
+    font-size: 15px;
+    color: #374151;
+    line-height: 1.5;
+}
+
+/* Optional: colorful top border for each card for uniqueness */
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 6px;
+    width: 100%;
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6, #f43f5e);
+    /* blue-purple-pink gradient */
+}

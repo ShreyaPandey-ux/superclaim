@@ -1,0 +1,80 @@
+.claim-container {
+    padding: 30px;
+    background: #f9fafb;
+    /* light background */
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.title {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #1f2937;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    width: 300px;
+    font-size: 14px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background-color: #2563eb;
+    /* blue header */
+    color: white;
+}
+
+th,
+td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+tbody tr:hover {
+    background-color: #f3f4f6;
+    /* hover row color */
+}
+
+.status.approved {
+    color: #16a34a;
+    /* green */
+    font-weight: 600;
+}
+
+.status.pending {
+    color: #ca8a04;
+    /* yellow */
+    font-weight: 600;
+}
+
+.status.rejected {
+    color: #dc2626;
+    /* red */
+    font-weight: 600;
+}
+
+.no-data {
+    text-align: center;
+    color: #6b7280;
+    padding: 20px 0;
+}
