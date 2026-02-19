@@ -1,4 +1,3 @@
-// src/pages/BillDetails.js
 import React from "react";
 import { claimData } from "../Data/ClaimData";
 import "./BillDetails.css";
@@ -20,7 +19,6 @@ export default function BillDetails() {
             {claim.bills && claim.bills.length > 0 ? (
               claim.bills.map((bill) => (
                 <div key={bill.invoice} className="bill-card">
-                  {/* Invoice Table */}
                   <table className="invoice-table">
                     <thead>
                       <tr>
@@ -39,8 +37,6 @@ export default function BillDetails() {
                       </tr>
                     </tbody>
                   </table>
-
-                  {/* Items Table */}
                   <table className="items-table">
                     <thead>
                       <tr>
@@ -69,8 +65,7 @@ export default function BillDetails() {
               <p className="no-data">No bills found for this claim</p>
             )}
           </div>
-        ))
-      )}
+        )))}
     </div>
   );
 }

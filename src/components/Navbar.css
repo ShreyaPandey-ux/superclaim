@@ -1,27 +1,21 @@
-/* Navbar.css */
-
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 15px 30px;
     background-color: #1f2937;
-    /* dark gray */
     color: white;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
-
 .logo {
     font-size: 24px;
     font-weight: bold;
 }
-
 .nav-links {
     list-style: none;
     display: flex;
     gap: 25px;
 }
-
 .nav-links li a {
     text-decoration: none;
     color: white;
@@ -30,23 +24,14 @@
     border-radius: 5px;
     transition: background-color 0.2s, color 0.2s;
 }
-
-/* Hover effect */
 .nav-links li a:hover {
     background-color: #60a5fa;
-    /* blue background */
     color: #ffffff;
 }
-
-/* Active link styling using React Router "NavLink" (optional) */
-/* If you want active highlighting, change Link to NavLink and use this class */
 .active-link {
     background-color: #2563eb;
-    /* darker blue */
     color: #ffffff;
 }
-
-/* Responsive for small screens */
 @media (max-width: 768px) {
     .nav-links {
         flex-direction: column;
@@ -57,9 +42,7 @@
         right: 0;
         padding: 20px;
         display: none;
-        /* For a mobile toggle menu */
     }
-
     .nav-links.show {
         display: flex;
     }

@@ -4,27 +4,19 @@ import "./PatientInfo.css";
 
 export default function PatientInfo() {
   const [searchTerm, setSearchTerm] = useState("");
-
   const filteredClaims = claimData.filter(
     (claim) =>
       claim.patient_name.toLowerCase().includes(searchTerm.toLowerCase()) ||
       claim.policy_number.toLowerCase().includes(searchTerm.toLowerCase()),
   );
-
   return (
     <div className="patient-container">
       <h2 className="title">Patient Info</h2>
-
       <div className="search-container">
-        <input
-          type="text"
-          placeholder="Search by Patient Name or Policy..."
-          value={searchTerm}
-          onChange={(e) => setSearchTerm(e.target.value)}
-        />
+        <input type="text" placeholder="Search by Patient Name or Policy..."value={searchTerm}
+          onChange={(e) => setSearchTerm(e.target.value)}/>
         <span>Showing {filteredClaims.length} results</span>
       </div>
-
       <div className="table-wrapper">
         <table>
           <thead>
@@ -49,9 +41,7 @@ export default function PatientInfo() {
               ))
             ) : (
               <tr>
-                <td colSpan="5" className="no-data">
-                  No patient info found
-                </td>
+                <td colSpan="5" className="no-data">No patient info found</td>
               </tr>
             )}
           </tbody>

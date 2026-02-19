@@ -1,12 +1,10 @@
-// src/pages/ClaimSummary.js
 import React, { useState } from "react";
-import { claimData } from "../Data/ClaimData"; // your data file
+import { claimData } from "../Data/ClaimData";
 import "./ClaimSummary.css";
 
 export default function ClaimSummary() {
   const [searchTerm, setSearchTerm] = useState("");
 
-  // Safe filtering to avoid runtime errors
   const filteredClaims = (claimData || []).filter((claim) => {
     const claimId = claim.claim_id ? claim.claim_id.toLowerCase() : "";
     const patientName = claim.patient_name
@@ -27,8 +25,6 @@ export default function ClaimSummary() {
   return (
     <div className="claim-container">
       <h2 className="title">Claim Summary</h2>
-
-      {/* Search Box */}
       <div className="search-box">
         <input
           type="text"
@@ -38,8 +34,6 @@ export default function ClaimSummary() {
         />
         <span>Showing {filteredClaims.length} results</span>
       </div>
-
-      {/* Table */}
       <div className="table-wrapper">
         <table>
           <thead>
@@ -54,22 +48,18 @@ export default function ClaimSummary() {
             </tr>
           </thead>
           <tbody>
-            {filteredClaims.length > 0 ? (
+            {filteredClaims.length ? (
               filteredClaims.map((claim) => {
                 const status = claim.status ? claim.status.toLowerCase() : "";
+                let statusClass = "rejected";
+                if (status === "approved") statusClass = "approved";
+                else if (status === "pending") statusClass = "pending";
+
                 return (
                   <tr key={claim.id}>
                     <td>{claim.claim_id || "-"}</td>
                     <td>{claim.type || "-"}</td>
-                    <td
-                      className={`status ${
-                        status === "approved"
-                          ? "approved"
-                          : status === "pending"
-                            ? "pending"
-                            : "rejected"
-                      }`}
-                    >
+                    <td className={`status ${statusClass}`}>
                       {claim.status || "-"}
                     </td>
                     <td>₹ {claim.claimed_amount || 0}</td>
